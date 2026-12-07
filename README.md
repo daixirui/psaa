@@ -2,6 +2,16 @@
 
 [中文](#中文) · [English](#english)
 
+## 展示 · Showcase
+
+极星 2 仪表。Polestar 2 instrument cluster.
+
+<img src="docs/media/cluster.jpg" alt="Polestar 2 instrument cluster" width="320">
+
+仪表投屏演示。Cluster casting demo.
+
+https://github.com/user-attachments/assets/87e00ac8-1d93-4961-85f2-f2af311ef86c
+
 ## 中文
 
 PSAA 是车载投屏软件，把安卓手机上的应用画面和播放信息投到车机。面向沃尔沃、极星 2 等 AOSP 车机，并对极星 2 仪表盘显示做了定向优化。
