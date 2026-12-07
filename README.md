@@ -1,6 +1,6 @@
-# PSAA 2.2.0 迁移包
+# PSAA 2.2.0 
 
-PSAA 车载投屏迁移包，适用于带 Magisk Root 的 Android 手机。
+PSAA 车载投屏软件，适用于带 Magisk Root 的 Android 手机。
 
 ## 内容
 
