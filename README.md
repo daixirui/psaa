@@ -30,6 +30,22 @@ PSAA 是车载投屏软件，把安卓手机上的应用画面和播放信息投
 4. 把播放信息显示到仪表盘，不显示歌词。
 5. 可以开启网易云唱歌模式。
 
+### 重要说明
+
+> [!IMPORTANT]
+> 为了让仪表盘在导航时也能投放内容，我按 Polestar 设计规则绘制了一整套叠加的导航元素。在尽可能精简的情况下，显示这些比较重要的信息：
+>
+> - 区间测速
+> - 区间超速
+> - 超速
+> - 红绿灯倒计时
+> - 路口信息
+> - 转向信息
+> - 下一个路口
+> - 车道级导航
+>
+> 以前即使使用车机自带导航，仪表上也看不到这些信息，必须打开车机大屏导航才能看到。
+
 ### 操作步骤
 
 1. 准备一台 Android 12 及以上的手机，完成 Root 并安装 Magisk。
@@ -108,6 +124,22 @@ PSAA casts Android app screens and playback information to a car head unit. It t
 3. Cast an app's screen to the instrument cluster.
 4. Show playback information on the instrument cluster. Lyrics are not shown.
 5. NetEase Cloud Music singing mode can be turned on.
+
+### Important
+
+> [!IMPORTANT]
+> So the instrument cluster can show content while navigating, I drew a full set of overlaid navigation elements using Polestar design rules. Kept as compact as possible, they show the information that matters:
+>
+> - Interval speed check
+> - Speeding inside an interval-speed section
+> - Speeding
+> - Traffic-light countdown
+> - Intersection information
+> - Turn guidance
+> - The next intersection
+> - Lane-level navigation
+>
+> Even the car's built-in navigation did not show these on the cluster. You had to open the large center-screen navigation to see them.
 
 ### Setup
 
