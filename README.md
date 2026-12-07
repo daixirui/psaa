@@ -107,6 +107,10 @@ https://github.com/daixirui/psaa-source
 
 本软件与沃尔沃、极星及相关应用的权利人没有关联，未获其授权或认可。
 
+### 联系方式
+
+微信：multiroctor
+
 ## English
 
 PSAA casts Android app screens and playback information to a car head unit. It targets AOSP head units such as Volvo and Polestar 2, with the instrument cluster display tuned for Polestar 2.
@@ -201,3 +205,7 @@ You alone are responsible for downloading, installing, using, or being unable to
 The author makes no warranty that the software is suitable, safe, stable, or continuously available, and accepts no liability for those losses. Continuing to use it means you understand and accept these risks.
 
 This software is not affiliated with, authorized by, or endorsed by Volvo, Polestar, or the owners of the related apps.
+
+### Contact
+
+WeChat: multiroctor
