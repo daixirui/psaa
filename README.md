@@ -81,6 +81,16 @@ https://github.com/daixirui/psaa-source
 - 本安装包使用调试签名，仅用于个人设备迁移；
 - Root / Magisk 模块具有高权限，安装前请自行评估风险。
 
+### 免责声明
+
+本软件按「现状」提供，仅供个人学习、研究和在自有设备上使用。
+
+使用、安装或无法使用本软件所产生的一切后果，均由使用者自行承担，与作者无关。这些后果包括但不限于：车辆、手机、车机或数据损坏，行驶与显示异常，账号或第三方软件受到影响，以及因此产生的任何直接或间接损失。
+
+作者不保证本软件适用、安全、稳定，或不间断可用，也不对上述损失负责。继续使用即表示你已理解并接受上述风险。
+
+本软件与沃尔沃、极星及相关应用的权利人没有关联，未获其授权或认可。
+
 ## English
 
 PSAA casts Android app screens and playback information to a car head unit. It targets AOSP head units such as Volvo and Polestar 2, with the instrument cluster display tuned for Polestar 2.
@@ -149,3 +159,13 @@ https://github.com/daixirui/psaa-source
 - The published APK does not contain a Google Android Auto certificate private key.
 - This package is debug-signed and is only for setting up your own devices.
 - The root / Magisk module has high privileges. Review the risk before installing.
+
+### Disclaimer
+
+This software is provided as is, for personal study, research, and use on devices you own.
+
+You alone are responsible for downloading, installing, using, or being unable to use it. Any consequence is unrelated to the author. That includes, without limitation, damage to a vehicle, phone, head unit, or data, abnormal driving or display behavior, effects on accounts or third-party software, and any direct or indirect loss that follows.
+
+The author makes no warranty that the software is suitable, safe, stable, or continuously available, and accepts no liability for those losses. Continuing to use it means you understand and accept these risks.
+
+This software is not affiliated with, authorized by, or endorsed by Volvo, Polestar, or the owners of the related apps.
