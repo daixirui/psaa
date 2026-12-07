@@ -16,6 +16,16 @@ PSAA 是车载投屏软件，把安卓手机上的应用画面和播放信息投
 4. 把播放信息显示到仪表盘，不显示歌词。
 5. 可以开启网易云唱歌模式。
 
+## 操作步骤
+
+1. 准备一台 Android 12 及以上的手机，完成 Root 并安装 Magisk。
+2. 下载并安装 PSAA。
+3. 下载 `psaa-display-host.zip` 模块，安装到 Magisk，然后重启手机。
+4. 打开 PSAA。进入「高级 → 设置 → 车机音频」，允许权限；再进入「高级 → 允许 Root 启动」。
+5. 点击车机屏幕，勾选要显示在车机内的应用。
+
+命令行安装见 [安装说明.md](安装说明.md)。
+
 ## 内容
 
 ```text
@@ -45,18 +55,6 @@ GPLv3 对应源码：
 ```text
 https://github.com/daixirui/psaa-source
 ```
-
-## 新手机安装概览
-
-```text
-1. 安装 PSAA APK
-2. 在 PSAA 中允许 Root
-3. 安装 Magisk 模块 psaa-display-host.zip
-4. 重启手机
-5. 重新配对车机
-```
-
-详细步骤见 [安装说明.md](安装说明.md)。
 
 ## 版本
 
